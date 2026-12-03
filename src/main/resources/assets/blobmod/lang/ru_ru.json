@@ -1,0 +1,7 @@
+{
+  "key.blobmod.toggle": "Вкл/выкл тело-блоб",
+  "key.blobmod.scatter": "Рассыпаться на кубы",
+  "category.blobmod": "Blob Body",
+  "msg.blobmod.on": "Тело-блоб: ВКЛ",
+  "msg.blobmod.off": "Тело-блоб: ВЫКЛ"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "blobmod",
+  "version": "${version}",
+  "name": "Blob Body",
+  "description": "Your body is made of ~200 jelly cubes: scatter on hard landings, boat in water, wall climbing.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.blobmod.BlobClient"]
+  },
+  "mixins": [
+    { "config": "blobmod.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

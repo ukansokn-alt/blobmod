@@ -1,0 +1,7 @@
+{
+  "key.blobmod.toggle": "Toggle blob body",
+  "key.blobmod.scatter": "Burst into cubes",
+  "category.blobmod": "Blob Body",
+  "msg.blobmod.on": "Blob body: ON",
+  "msg.blobmod.off": "Blob body: OFF"
+}
